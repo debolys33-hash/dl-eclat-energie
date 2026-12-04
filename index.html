@@ -475,7 +475,33 @@
                         </button>
                     </div>
                 </div>
-
+                
+                <!-- SOURCILS 3 : Épilation au Fil -->
+                <div class="service-card bg-blanc-creme rounded-3xl p-8 border border-rose-poudre/50 shadow-card hover:border-dore-champagne/70 transition-all duration-300 flex flex-col justify-between group" data-service-cat="sourcils">
+                    <div>
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="px-3 py-1 rounded-full bg-rose-poudre/50 text-xs font-medium text-charbon-profond">Sourcils &amp; Visage</span>
+                            <span class="font-serif text-2xl font-semibold text-dore-champagne">12 €</span>
+                        </div>
+                        <h3 class="font-serif text-2xl font-semibold text-charbon-profond group-hover:text-dore-champagne transition-colors">
+                            Épilation au Fil
+                        </h3>
+                        <div class="flex items-center gap-2 text-xs text-taupe-doux mt-2 mb-4">
+                            <i class="ph ph-clock text-dore-champagne text-sm"></i>
+                            <span>Durée : 20 min</span>
+                        </div>
+                        <p class="text-sm text-taupe-doux leading-relaxed font-light">
+                            Tracé précis des sourcils ou épilation douce des zones du visage (lèvre, menton), idéale pour structurer le regard tout en respectant les peaux sensibles.
+                        </p>
+                    </div>
+                    <div class="mt-8 pt-4 border-t border-beige-nude">
+                        <button type="button" onclick="openBookingModal('Épilation au Fil (12€)')" class="w-full py-2.5 rounded-full border border-charbon-profond/20 hover:bg-charbon-profond hover:text-white text-charbon-profond text-xs font-medium transition-colors flex items-center justify-center gap-1.5">
+                            <span>Réserver</span>
+                            <i class="ph ph-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+                
                 <!-- MAGNÉTISME -->
                 <div class="service-card bg-blanc-creme rounded-3xl p-8 border-2 border-dore-champagne/60 shadow-soft relative flex flex-col justify-between group" data-service-cat="magnetisme">
                     <div class="absolute -top-3.5 right-8 bg-dore-champagne text-white text-[10px] uppercase tracking-widest font-semibold px-3.5 py-1 rounded-full shadow-sm">
@@ -1229,7 +1255,6 @@ Je recommande +++. »
             </div>
         </div>
     </footer>
-
 <!-- ==========================================
          MODALE INTERACTIVE DE PRISE DE RENDEZ-VOUS
          ========================================== -->
@@ -1260,7 +1285,7 @@ Je recommande +++. »
 
                     <div>
                         <label for="service-select" class="block text-xs font-semibold uppercase tracking-wider text-charbon-profond mb-1.5">
-                            1. Prestation souhaitée *
+1. Prestation souhaitée *
                         </label>
                         <select id="service-select" name="Prestation" required class="w-full px-4 py-3 rounded-2xl bg-white border border-rose-poudre/80 text-sm text-charbon-profond focus:outline-none focus:border-dore-champagne">
                             <optgroup label="Beauté des Cils">
@@ -1287,6 +1312,7 @@ Je recommande +++. »
                             <optgroup label="Sourcils & Brow Lift">
                                 <option value="Brow Lift Naturel (40€)">Brow Lift Naturel (40 € • 45min)</option>
                                 <option value="Brow Lift avec Teinture (50€)">Brow Lift avec Teinture (50 € • 45min)</option>
+                                <option value="Épilation au Fil (12€)">Épilation au Fil (12 € • 20min)</option>
                             </optgroup>
                             <optgroup label="Magnétisme">
                                 <option value="Magnétisme (30€)">Magnétisme (30 € • 30min)</option>
@@ -1297,13 +1323,13 @@ Je recommande +++. »
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <div>
                             <label for="booking-date" class="block text-xs font-semibold uppercase tracking-wider text-charbon-profond mb-1.5">
-                                2. Date souhaitée *
+2. Date souhaitée *
                             </label>
                             <input type="date" id="booking-date" name="Date souhaitée" required class="w-full px-4 py-3 rounded-2xl bg-white border border-rose-poudre/80 text-sm text-charbon-profond focus:outline-none focus:border-dore-champagne">
                         </div>
                         <div>
                             <label for="booking-time" class="block text-xs font-semibold uppercase tracking-wider text-charbon-profond mb-1.5">
-                                3. Créneau souhaité *
+3. Créneau souhaité *
                             </label>
                             <select id="booking-time" name="Créneau souhaité" required class="w-full px-4 py-3 rounded-2xl bg-white border border-rose-poudre/80 text-sm text-charbon-profond focus:outline-none focus:border-dore-champagne">
                                 <option value="09:00">09h00</option>
