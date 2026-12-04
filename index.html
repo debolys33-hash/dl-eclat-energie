@@ -857,12 +857,13 @@
    </script>
     </section>
 <!-- ==========================================
-         6. AVIS CLIENTES & RETOURS D'EXPÉRIENCE
+         6. AVIS CLIENTES & RETOURS D'EXPÉRIENCE (CARROUSEL)
          ========================================== -->
     <section id="avis" class="py-20 bg-white">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             
-            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+            <!-- En-tête + Boutons navigation -->
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6">
                 <div>
                     <span class="text-xs font-semibold uppercase tracking-[0.2em] text-dore-champagne">Témoignages</span>
                     <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold text-charbon-profond mt-2">
@@ -873,93 +874,186 @@
                     </p>
                 </div>
 
-                <a 
-                    href="https://g.page/r/CaCC0bXB0t77EBM/review" 
-                    target="_blank" 
-                    rel="noopener noreferrer"
-                    class="inline-flex items-center justify-center px-6 py-3 rounded-full bg-charbon-profond text-white text-xs font-medium tracking-wide hover:bg-dore-champagne transition-colors self-start md:self-auto"
-                >
-                    Voir ou laisser un avis Google
-                </a>
+                <div class="flex flex-wrap items-center gap-3 self-start md:self-auto">
+                    <!-- Flèches de défilement -->
+                    <div class="flex items-center gap-2 mr-1">
+                        <button 
+                            type="button" 
+                            onclick="scrollAvis(-1)" 
+                            aria-label="Avis précédent"
+                            class="w-10 h-10 rounded-full border border-rose-poudre/80 bg-blanc-creme hover:bg-dore-champagne hover:text-white hover:border-dore-champagne text-charbon-profond flex items-center justify-center transition-colors shadow-sm"
+                        >
+                            <i class="ph ph-caret-left text-base"></i>
+                        </button>
+                        <button 
+                            type="button" 
+                            onclick="scrollAvis(1)" 
+                            aria-label="Avis suivant"
+                            class="w-10 h-10 rounded-full border border-rose-poudre/80 bg-blanc-creme hover:bg-dore-champagne hover:text-white hover:border-dore-champagne text-charbon-profond flex items-center justify-center transition-colors shadow-sm"
+                        >
+                            <i class="ph ph-caret-right text-base"></i>
+                        </button>
+                    </div>
+
+                    <a 
+                        href="https://g.page/r/CaCC0bXB0t77EBM/review" 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                        class="inline-flex items-center justify-center px-6 py-3 rounded-full bg-charbon-profond text-white text-xs font-medium tracking-wide hover:bg-dore-champagne transition-colors"
+                    >
+                        Voir ou laisser un avis Google
+                    </a>
+                </div>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <!-- Piste défilante des avis -->
+            <div 
+                id="avis-carousel" 
+                class="flex gap-6 overflow-x-auto snap-x snap-mandatory scroll-smooth pb-4 [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden"
+            >
                 
                 <!-- Avis 1 -->
-                <div class="rounded-3xl bg-blanc-creme/70 border border-rose-poudre/50 p-6 shadow-card flex flex-col justify-between">
+                <article class="avis-slide shrink-0 w-[88%] sm:w-[48%] lg:w-[calc(33.333%-1rem)] snap-start rounded-3xl bg-blanc-creme/80 border border-rose-poudre/50 p-6 shadow-card flex flex-col justify-between">
                     <div>
                         <div class="flex items-center justify-between mb-3">
                             <span class="text-dore-champagne text-sm tracking-widest">★★★★★</span>
-                            <time datetime="2026-10" class="text-xs text-taupe-doux/80 font-light">Novembre 2026</time>
+                            <time datetime="2026-11" class="text-xs text-taupe-doux/80 font-light">Novembre 2026</time>
                         </div>
                         <p class="text-sm text-charbon-profond/90 leading-relaxed font-light">
-                            «Une prestation au top du début à la fin ! 🥰 Je suis vraiment ravie du résultat, mes cils sont magnifiques ! Un travail soigné, beaucoup de douceur et un super accueil. On se sent tout de suite à l’aise. Merci pour ce joli moment et ce superbe résultat, je recommande à 100 % ! ❤️ »
+                            « Une prestation au top du début à la fin ! 🥰 Je suis vraiment ravie du résultat, mes cils sont magnifiques ! Un travail soigné, beaucoup de douceur et un super accueil. On se sent tout de suite à l’aise. Merci pour ce joli moment et ce superbe résultat, je recommande à 100 % ! ❤️ »
                         </p>
                     </div>
-                    <div class="mt-6 pt-4 border-t border-rose-poudre/40">
-                        <p class="font-serif text-base font-medium text-charbon-profond">sanjana checkimanin dravoutin</p>
-                        <p class="text-xs text-taupe-doux">Pose hybride</p>
+                    <div class="mt-6 pt-4 border-t border-rose-poudre/40 flex items-center justify-between gap-2">
+                        <div>
+                            <p class="font-serif text-base font-medium text-charbon-profond">sanjana checkimanin dravoutin</p>
+                            <p class="text-xs text-taupe-doux">Pose hybride</p>
+                        </div>
+                        <span class="text-[10px] uppercase tracking-wider text-dore-champagne font-medium bg-rose-poudre/30 px-2.5 py-1 rounded-full">Avis Google</span>
                     </div>
-                </div>
+                </article>
 
                 <!-- Avis 2 -->
-                <div class="rounded-3xl bg-blanc-creme/70 border border-rose-poudre/50 p-6 shadow-card flex flex-col justify-between">
+                <article class="avis-slide shrink-0 w-[88%] sm:w-[48%] lg:w-[calc(33.333%-1rem)] snap-start rounded-3xl bg-blanc-creme/80 border border-rose-poudre/50 p-6 shadow-card flex flex-col justify-between">
                     <div>
                         <div class="flex items-center justify-between mb-3">
                             <span class="text-dore-champagne text-sm tracking-widest">★★★★★</span>
-                            <time datetime="2026-09" class="text-xs text-taupe-doux/80 font-light">Novembre 2026</time>
+                            <time datetime="2026-11" class="text-xs text-taupe-doux/80 font-light">Novembre 2026</time>
                         </div>
                         <p class="text-sm text-charbon-profond/90 leading-relaxed font-light">
-                            « Très bonne expérience avec Deborah, professionnelle agréable et attentionnée.
-J'aime beaucoup ce que fait Deborah, résultat très naturel pour la pose d'extension de cils en cils à cils.
-Deborah respecte vos demandes.
-Un bon moment de détente.
-Je recommande +++. »
+                            « Très bonne expérience avec Deborah, professionnelle agréable et attentionnée. J'aime beaucoup ce que fait Deborah, résultat très naturel pour la pose d'extension de cils en cil à cil. Deborah respecte vos demandes. Un bon moment de détente. Je recommande +++. »
                         </p>
                     </div>
-                    <div class="mt-6 pt-4 border-t border-rose-poudre/40">
-                        <p class="font-serif text-base font-medium text-charbon-profond">Isabelle D.</p>
-                        <p class="text-xs text-taupe-doux">Pose Cils à Cils</p>
+                    <div class="mt-6 pt-4 border-t border-rose-poudre/40 flex items-center justify-between gap-2">
+                        <div>
+                            <p class="font-serif text-base font-medium text-charbon-profond">Isabelle D.</p>
+                            <p class="text-xs text-taupe-doux">Pose Cil à Cil</p>
+                        </div>
+                        <span class="text-[10px] uppercase tracking-wider text-dore-champagne font-medium bg-rose-poudre/30 px-2.5 py-1 rounded-full">Avis Google</span>
                     </div>
-                </div>
+                </article>
                 
                 <!-- Avis 3 -->
-                <div class="rounded-3xl bg-blanc-creme/70 border border-rose-poudre/50 p-6 shadow-card flex flex-col justify-between">
+                <article class="avis-slide shrink-0 w-[88%] sm:w-[48%] lg:w-[calc(33.333%-1rem)] snap-start rounded-3xl bg-blanc-creme/80 border border-rose-poudre/50 p-6 shadow-card flex flex-col justify-between">
                     <div>
                         <div class="flex items-center justify-between mb-3">
                             <span class="text-dore-champagne text-sm tracking-widest">★★★★★</span>
-                            <time datetime="2026-10" class="text-xs text-taupe-doux/80 font-light">Décembre 2026</time>
+                            <time datetime="2026-12" class="text-xs text-taupe-doux/80 font-light">Décembre 2026</time>
                         </div>
                         <p class="text-sm text-charbon-profond/90 leading-relaxed font-light">
-                            «Je vous recommande Deborah pour votre pose d’extension de cils. Elle est très douce et le résultat est impeccable ! Merci beaucoup !»
+                            « Je vous recommande Deborah pour votre pose d’extension de cils. Elle est très douce et le résultat est impeccable ! Merci beaucoup ! »
                         </p>
                     </div>
-                    <div class="mt-6 pt-4 border-t border-rose-poudre/40">
-                        <p class="font-serif text-base font-medium text-charbon-profond">Lambert Laure</p>
-                        <p class="text-xs text-taupe-doux">Pose hybride</p>
+                    <div class="mt-6 pt-4 border-t border-rose-poudre/40 flex items-center justify-between gap-2">
+                        <div>
+                            <p class="font-serif text-base font-medium text-charbon-profond">Lambert Laure</p>
+                            <p class="text-xs text-taupe-doux">Pose hybride</p>
+                        </div>
+                        <span class="text-[10px] uppercase tracking-wider text-dore-champagne font-medium bg-rose-poudre/30 px-2.5 py-1 rounded-full">Avis Google</span>
                     </div>
-                </div>
+                </article>
                 
                 <!-- Avis 4 -->
-                <div class="rounded-3xl bg-blanc-creme/70 border border-rose-poudre/50 p-6 shadow-card flex flex-col justify-between">
+                <article class="avis-slide shrink-0 w-[88%] sm:w-[48%] lg:w-[calc(33.333%-1rem)] snap-start rounded-3xl bg-blanc-creme/80 border border-rose-poudre/50 p-6 shadow-card flex flex-col justify-between">
                     <div>
                         <div class="flex items-center justify-between mb-3">
                             <span class="text-dore-champagne text-sm tracking-widest">★★★★★</span>
-                            <time datetime="2026-10" class="text-xs text-taupe-doux/80 font-light">Décembre 2026</time>
+                            <time datetime="2026-12" class="text-xs text-taupe-doux/80 font-light">Décembre 2026</time>
                         </div>
                         <p class="text-sm text-charbon-profond/90 leading-relaxed font-light">
-                            «Bon moment passé avec Deborah»
+                            « Bon moment passé avec Deborah »
                         </p>
                     </div>
-                    <div class="mt-6 pt-4 border-t border-rose-poudre/40">
-                        <p class="font-serif text-base font-medium text-charbon-profond">Caroline Martineau</p>
-                        <p class="text-xs text-taupe-doux">Pose Cils à Cils</p>
+                    <div class="mt-6 pt-4 border-t border-rose-poudre/40 flex items-center justify-between gap-2">
+                        <div>
+                            <p class="font-serif text-base font-medium text-charbon-profond">Caroline Martineau</p>
+                            <p class="text-xs text-taupe-doux">Pose Cil à Cil</p>
+                        </div>
+                        <span class="text-[10px] uppercase tracking-wider text-dore-champagne font-medium bg-rose-poudre/30 px-2.5 py-1 rounded-full">Avis Google</span>
                     </div>
-                </div>
-                
+                </article>
+
             </div>
+
+            <!-- Indicateurs de défilement (points) -->
+            <div id="avis-dots" class="flex justify-center items-center gap-2 mt-6"></div>
         </div>
     </section>
+
+    <script>
+        (function () {
+            const carousel = document.getElementById('avis-carousel');
+            const dotsContainer = document.getElementById('avis-dots');
+            if (!carousel || !dotsContainer) return;
+
+            const slides = carousel.querySelectorAll('.avis-slide');
+
+            // Création des points indicateurs
+            slides.forEach((_, index) => {
+                const dot = document.createElement('button');
+                dot.type = 'button';
+                dot.ariaLabel = `Aller à l'avis ${index + 1}`;
+                dot.className = 'h-2 rounded-full transition-all duration-300 ' + (index === 0 ? 'w-6 bg-dore-champagne' : 'w-2 bg-rose-poudre');
+                dot.addEventListener('click', () => {
+                    const target = slides[index];
+                    carousel.scrollTo({ left: target.offsetLeft - carousel.offsetLeft, behavior: 'smooth' });
+                });
+                dotsContainer.appendChild(dot);
+            });
+
+            // Mise à jour du point actif au défilement
+            carousel.addEventListener('scroll', () => {
+                const dots = dotsContainer.querySelectorAll('button');
+                let activeIndex = 0;
+                let minDiff = Infinity;
+
+                slides.forEach((slide, idx) => {
+                    const diff = Math.abs((slide.offsetLeft - carousel.offsetLeft) - carousel.scrollLeft);
+                    if (diff < minDiff) {
+                        minDiff = diff;
+                        activeIndex = idx;
+                    }
+                });
+
+                dots.forEach((dot, idx) => {
+                    dot.className = 'h-2 rounded-full transition-all duration-300 ' + (idx === activeIndex ? 'w-6 bg-dore-champagne' : 'w-2 bg-rose-poudre');
+                });
+            });
+
+            // Défilement via les flèches
+            window.scrollAvis = function (direction) {
+                const slideWidth = slides[0] ? slides[0].offsetWidth + 24 : 360;
+                const maxScroll = carousel.scrollWidth - carousel.clientWidth;
+
+                if (direction === 1 && carousel.scrollLeft >= maxScroll - 10) {
+                    carousel.scrollTo({ left: 0, behavior: 'smooth' });
+                } else if (direction === -1 && carousel.scrollLeft <= 10) {
+                    carousel.scrollTo({ left: maxScroll, behavior: 'smooth' });
+                } else {
+                    carousel.scrollBy({ left: direction * slideWidth, behavior: 'smooth' });
+                }
+            };
+        })();
+    </script>
     <!-- ==========================================
          5. PRÉPARATION & ENTRETIEN (4 ONGLETS INTERACTIFS)
          ========================================== -->
