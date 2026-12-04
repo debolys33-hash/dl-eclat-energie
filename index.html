@@ -476,26 +476,42 @@
                     </div>
                 </div>
                 
-                <!-- SOURCILS 3 : Épilation au Fil -->
-                <div class="service-card bg-blanc-creme rounded-3xl p-8 border border-rose-poudre/50 shadow-card hover:border-dore-champagne/70 transition-all duration-300 flex flex-col justify-between group" data-service-cat="sourcils">
+               <!-- SOURCILS 3 : Épilation au Fil -->
+                <div class="service-card bg-blanc-creme border border-rose-poudre/70 rounded-3xl p-6 sm:p-7 shadow-card hover:border-dore-champagne/70 transition-all duration-300 flex flex-col justify-between group" data-service-cat="sourcils">
                     <div>
-                        <div class="flex justify-between items-start mb-4">
+                        <div class="flex items-center justify-between gap-2 mb-2">
                             <span class="px-3 py-1 rounded-full bg-rose-poudre/50 text-xs font-medium text-charbon-profond">Sourcils &amp; Visage</span>
-                            <span class="font-serif text-2xl font-semibold text-dore-champagne">12 €</span>
+                            <span class="text-xs uppercase tracking-wider text-dore-hover font-medium whitespace-nowrap">À la carte</span>
                         </div>
-                        <h3 class="font-serif text-2xl font-semibold text-charbon-profond group-hover:text-dore-champagne transition-colors">
+
+                        <h3 class="font-serif text-2xl font-semibold text-charbon-profond group-hover:text-dore-champagne transition-colors mt-3 mb-2">
                             Épilation au Fil
                         </h3>
-                        <div class="flex items-center gap-2 text-xs text-taupe-doux mt-2 mb-4">
-                            <i class="ph ph-clock text-dore-champagne text-sm"></i>
-                            <span>Durée : 20 min</span>
-                        </div>
-                        <p class="text-sm text-taupe-doux leading-relaxed font-light">
-                            Tracé précis des sourcils ou épilation douce des zones du visage (lèvre, menton), idéale pour structurer le regard tout en respectant les peaux sensibles.
+
+                        <p class="text-taupe-doux text-sm leading-relaxed mb-5 font-light">
+                            Tracé net et précis tout en douceur, idéal pour structurer le regard et respecter les peaux sensibles.
                         </p>
+
+                        <div class="bg-beige-nude/50 rounded-xl p-3.5 border border-rose-poudre/40">
+                            <ul class="space-y-2 text-sm">
+                                <li class="flex items-center justify-between">
+                                    <span class="text-taupe-doux">Sourcils</span>
+                                    <span class="font-semibold text-charbon-profond">10 €</span>
+                                </li>
+                                <li class="flex items-center justify-between">
+                                    <span class="text-taupe-doux">Lèvres</span>
+                                    <span class="font-semibold text-charbon-profond">8 €</span>
+                                </li>
+                                <li class="flex items-center justify-between">
+                                    <span class="text-taupe-doux">Bas du visage</span>
+                                    <span class="font-semibold text-charbon-profond">8 €</span>
+                                </li>
+                            </ul>
+                        </div>
                     </div>
-                    <div class="mt-8 pt-4 border-t border-beige-nude">
-                        <button type="button" onclick="openBookingModal('Épilation au Fil (12€)')" class="w-full py-2.5 rounded-full border border-charbon-profond/20 hover:bg-charbon-profond hover:text-white text-charbon-profond text-xs font-medium transition-colors flex items-center justify-center gap-1.5">
+
+                    <div class="mt-6 pt-4 border-t border-beige-nude">
+                        <button type="button" onclick="openBookingModal('Épilation au Fil — Sourcils (10 €)')" class="w-full py-2.5 rounded-full border border-charbon-profond/20 hover:bg-charbon-profond hover:text-white text-charbon-profond text-xs font-medium transition-colors flex items-center justify-center gap-1.5">
                             <span>Réserver</span>
                             <i class="ph ph-arrow-right"></i>
                         </button>
@@ -1323,13 +1339,12 @@ Je recommande +++. »
                                 <option value="Remplissage 4 semaines — Hybride (45 €)">4 sem. — Hybride (45 €)</option>
                                 <option value="Remplissage 4 semaines — Volume Russe (55 €)">4 sem. — Volume Russe (55 €)</option>
                             </optgroup>
-                            <optgroup label="Sourcils & Brow Lift">
+                         <optgroup label="Sourcils & Brow Lift">
                                 <option value="Brow Lift Naturel (40€)">Brow Lift Naturel (40 € • 45min)</option>
                                 <option value="Brow Lift avec Teinture (50€)">Brow Lift avec Teinture (50 € • 45min)</option>
-                                <option value="Épilation au Fil (12€)">Épilation au Fil (12 € • 20min)</option>
-                            </optgroup>
-                            <optgroup label="Magnétisme">
-                                <option value="Magnétisme (30€)">Magnétisme (30 € • 30min)</option>
+                                <option value="Épilation au Fil — Sourcils (10 €)">Épilation au Fil — Sourcils (10 €)</option>
+                                <option value="Épilation au Fil — Lèvres (8 €)">Épilation au Fil — Lèvres (8 €)</option>
+                                <option value="Épilation au Fil — Bas du visage (8 €)">Épilation au Fil — Bas du visage (8 €)</option>
                             </optgroup>
                         </select>
                     </div>
