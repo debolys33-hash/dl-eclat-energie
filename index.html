@@ -43,51 +43,7 @@
     </script>
 <style>
         body {
-            background:
-                radial-gradient(circle at 10% 10%, rgba(212, 175, 55, 0.22), transparent 35%),
-                radial-gradient(circle at 90% 15%, rgba(138, 40, 54, 0.12), transparent 38%),
-                radial-gradient(circle at 15% 60%, rgba(30, 58, 47, 0.10), transparent 42%),
-                radial-gradient(circle at 85% 85%, rgba(212, 175, 55, 0.20), transparent 40%),
-                linear-gradient(180deg, #F7ECE4 0%, #EDD8CA 50%, #E2C5B2 100%) !important;
-        }
-
-        header#navbar {
-            background-color: rgba(247, 236, 228, 0.94) !important;
-            border-bottom: 1px solid rgba(212, 175, 55, 0.45) !important;
-        }
-
-        #prestations {
-            background: linear-gradient(180deg, rgba(30, 58, 47, 0.06) 0%, rgba(216, 194, 177, 0.45) 100%) !important;
-            border-color: rgba(212, 175, 55, 0.4) !important;
-        }
-
-        /* Flocons de neige délicats */
-        .snowflake {
-            position: fixed;
-            top: -20px;
-            color: rgba(255, 255, 255, 0.85);
-            text-shadow: 0 0 6px rgba(197, 160, 117, 0.6);
-            user-select: none;
-            pointer-events: none;
-            z-index: 35;
-            animation: fall linear infinite;
-        }
-
-        @keyframes fall {
-            0% {
-                transform: translateY(-20px) translateX(0) rotate(0deg);
-                opacity: 0;
-            }
-            15% {
-                opacity: 0.9;
-            }
-            85% {
-                opacity: 0.85;
-            }
-            100% {
-                transform: translateY(105vh) translateX(25px) rotate(360deg);
-                opacity: 0;
-            }
+            background-color: #FDFBFA;
         }
     </style>
 </head>
@@ -97,13 +53,6 @@
          1. BARRE DE NAVIGATION & IDENTITÉ
          ========================================== -->
     <header id="navbar" class="fixed top-0 left-0 right-0 z-40 transition-all duration-300 bg-blanc-creme/90 backdrop-blur-md border-b border-beige-nude">
-        <!-- Bandeau Spécial Fêtes -->
-        <div class="bg-[#1E3A2F] text-[#FDFBFA] text-[11px] sm:text-xs py-2 px-4 text-center tracking-wide border-b border-[#D4AF37]/40">
-            <span class="inline-flex items-center justify-center gap-2 flex-wrap">
-                <span>✨ <strong>Fêtes de fin d'année</strong> : Offrez une parenthèse beauté &amp; bien-être avec nos <strong>Bons Cadeaux de Noël</strong> 🎄</span>
-                <a href="#noel-cadeaux" class="underline decoration-[#D4AF37] text-[#EEDAD4] hover:text-white font-medium ml-1">Découvrir →</a>
-            </span>
-        </div>
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
                <!-- Logo / Titre DL Éclat et Énergie -->
@@ -172,9 +121,9 @@
                 
                 <!-- Texte Héro -->
                 <div class="lg:col-span-6 space-y-6 text-center lg:text-left">
-                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blanc-creme/90 border border-dore-champagne/50 text-xs font-medium uppercase tracking-widest text-charbon-profond shadow-sm">
+                  <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-beige-nude border border-rose-poudre text-xs font-medium uppercase tracking-widest text-charbon-profond">
                         <i class="ph-fill ph-sparkle text-dore-champagne"></i>
-                        Édition de Noël • Cils, Brow Lift &amp; Magnétisme
+                        Extension de cils - Brow lift &amp; Magnétisme
                     </div>
                     
                     <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-semibold text-charbon-profond leading-[1.12]">
@@ -1616,14 +1565,6 @@ Je recommande +++ »
                                 <option value="Épilation au Fil — Lèvres (8 €)">Épilation au Fil — Lèvres (8 €)</option>
                                 <option value="Épilation au Fil — Bas du visage (8 €)">Épilation au Fil — Bas du visage (8 €)</option>
                             </optgroup>
-                            <optgroup label="Bons Cadeaux de Noël">
-                                <option value="Bon Cadeau Extensions de Cils">Bon Cadeau Noël — Extensions de Cils</option>
-                                <option value="Bon Cadeau Brow Lift">Bon Cadeau Noël — Brow Lift</option>
-                            </optgroup>
-                            <optgroup label="Magnétisme">
-                                <option value="Magnétisme (30€)" disabled>Magnétisme — Disponible à partir du 14/12/2026 (30 € • 30min)</option>
-                            </optgroup>
-                        </select>
                         </select>
                     </div>
 
