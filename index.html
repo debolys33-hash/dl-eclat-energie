@@ -41,22 +41,53 @@
             }
         }
     </script>
-  <style>
+<style>
         body {
             background:
-                radial-gradient(circle at 15% 15%, rgba(197, 160, 117, 0.24), transparent 40%),
-                radial-gradient(circle at 85% 12%, rgba(138, 46, 58, 0.07), transparent 38%),
-                linear-gradient(180deg, #F5E9E0 0%, #EAD7C9 55%, #DFC5B4 100%) !important;
+                radial-gradient(circle at 10% 10%, rgba(212, 175, 55, 0.22), transparent 35%),
+                radial-gradient(circle at 90% 15%, rgba(138, 40, 54, 0.12), transparent 38%),
+                radial-gradient(circle at 15% 60%, rgba(30, 58, 47, 0.10), transparent 42%),
+                radial-gradient(circle at 85% 85%, rgba(212, 175, 55, 0.20), transparent 40%),
+                linear-gradient(180deg, #F7ECE4 0%, #EDD8CA 50%, #E2C5B2 100%) !important;
         }
 
         header#navbar {
-            background-color: rgba(245, 233, 224, 0.92) !important;
-            border-bottom-color: rgba(197, 160, 117, 0.38) !important;
+            background-color: rgba(247, 236, 228, 0.94) !important;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.45) !important;
         }
 
         #prestations {
-            background-color: rgba(216, 194, 177, 0.48) !important;
-            border-color: rgba(197, 160, 117, 0.32) !important;
+            background: linear-gradient(180deg, rgba(30, 58, 47, 0.06) 0%, rgba(216, 194, 177, 0.45) 100%) !important;
+            border-color: rgba(212, 175, 55, 0.4) !important;
+        }
+
+        /* Flocons de neige délicats */
+        .snowflake {
+            position: fixed;
+            top: -20px;
+            color: rgba(255, 255, 255, 0.85);
+            text-shadow: 0 0 6px rgba(197, 160, 117, 0.6);
+            user-select: none;
+            pointer-events: none;
+            z-index: 35;
+            animation: fall linear infinite;
+        }
+
+        @keyframes fall {
+            0% {
+                transform: translateY(-20px) translateX(0) rotate(0deg);
+                opacity: 0;
+            }
+            15% {
+                opacity: 0.9;
+            }
+            85% {
+                opacity: 0.85;
+            }
+            100% {
+                transform: translateY(105vh) translateX(25px) rotate(360deg);
+                opacity: 0;
+            }
         }
     </style>
 </head>
@@ -66,6 +97,13 @@
          1. BARRE DE NAVIGATION & IDENTITÉ
          ========================================== -->
     <header id="navbar" class="fixed top-0 left-0 right-0 z-40 transition-all duration-300 bg-blanc-creme/90 backdrop-blur-md border-b border-beige-nude">
+        <!-- Bandeau Spécial Fêtes -->
+        <div class="bg-[#1E3A2F] text-[#FDFBFA] text-[11px] sm:text-xs py-2 px-4 text-center tracking-wide border-b border-[#D4AF37]/40">
+            <span class="inline-flex items-center justify-center gap-2 flex-wrap">
+                <span>✨ <strong>Fêtes de fin d'année</strong> : Offrez une parenthèse beauté &amp; bien-être avec nos <strong>Bons Cadeaux de Noël</strong> 🎄</span>
+                <a href="#noel-cadeaux" class="underline decoration-[#D4AF37] text-[#EEDAD4] hover:text-white font-medium ml-1">Découvrir →</a>
+            </span>
+        </div>
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between items-center h-20">
                <!-- Logo / Titre DL Éclat et Énergie -->
@@ -209,7 +247,89 @@
             </div>
         </div>
     </section>
+    
+<!-- ==========================================
+         SPÉCIAL NOËL : COFFRETS & BONS CADEAUX
+         ========================================== -->
+    <section id="noel-cadeaux" class="py-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto rounded-[2rem] bg-gradient-to-br from-[#1E3A2F] via-[#26473A] to-[#3A2328] text-blanc-creme p-8 sm:p-12 shadow-xl border border-[#D4AF37]/50 relative overflow-hidden">
+            
+            <!-- Halo doré décoratif -->
+            <div class="absolute -top-24 -right-24 w-80 h-80 rounded-full bg-[#D4AF37]/15 blur-3xl pointer-events-none"></div>
+            <div class="absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-[#8A2836]/25 blur-3xl pointer-events-none"></div>
 
+            <div class="relative z-10 text-center max-w-2xl mx-auto mb-10">
+                <span class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-white/10 border border-[#D4AF37]/50 text-[#F3D9B1] text-xs uppercase tracking-[0.2em] font-medium">
+                    🎄 Magie des Fêtes • Idées Cadeaux
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold mt-4 text-white">
+                    Sublimez vos Fêtes ou Offrez de l’Éclat
+                </h2>
+                <p class="text-sm sm:text-base text-white/80 mt-3 font-light">
+                    Préparez votre regard pour les réveillons ou glissez une attention douce et personnalisée sous le sapin.
+                </p>
+            </div>
+
+            <div class="relative z-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <!-- Carte 1 : Regard de Réveillon -->
+                <div class="rounded-3xl bg-white/10 backdrop-blur-md border border-[#D4AF37]/35 p-6 flex flex-col justify-between hover:border-[#D4AF37] transition-all">
+                    <div>
+                        <div class="flex items-center justify-between text-xs text-[#F3D9B1] uppercase tracking-wider mb-3">
+                            <span>✨ Spécial Réveillon</span>
+                            <span>Conseil beauté</span>
+                        </div>
+                        <h3 class="font-serif text-2xl font-semibold text-white mb-2">Regard Intense pour les Fêtes</h3>
+                        <p class="text-sm text-white/80 font-light leading-relaxed">
+                            Pensez à réserver votre pose <strong>Hybride</strong> ou <strong>Volume Russe</strong> 3 à 5 jours avant Noël ou le Nouvel An pour une tenue parfaite le jour J.
+                        </p>
+                    </div>
+                    <button type="button" onclick="openBookingModal('Pose Mixte (60€)')" class="mt-6 w-full py-2.5 rounded-full bg-[#D4AF37] hover:bg-[#C5A075] text-charbon-profond font-semibold text-xs transition-colors">
+                        Réserver mon créneau fêtes
+                    </button>
+                </div>
+
+                <!-- Carte 2 : Bon Cadeau Sur-Mesure -->
+                <div class="rounded-3xl bg-blanc-creme text-charbon-profond border-2 border-[#D4AF37] p-6 flex flex-col justify-between shadow-lg relative">
+                    <span class="absolute -top-3 right-6 bg-[#8A2836] text-white text-[10px] uppercase tracking-widest font-semibold px-3 py-1 rounded-full">
+                        Coup de cœur Noël
+                    </span>
+                    <div>
+                        <div class="flex items-center justify-between text-xs text-[#8A2836] font-semibold uppercase tracking-wider mb-3">
+                            <span>🎁 Carte Cadeau</span>
+                            <span>Montant libre ou soin</span>
+                        </div>
+                        <h3 class="font-serif text-2xl font-semibold text-charbon-profond mb-2">Bon Cadeau DL Éclat &amp; Énergie</h3>
+                        <p class="text-sm text-taupe-doux font-light leading-relaxed">
+                            Extensions de cils, Brow Lift ou séance de Magnétisme : offrez un moment rien que pour elle, présenté dans une jolie pochette prête à offrir.
+                        </p>
+                    </div>
+                    <button type="button" onclick="openBookingModal('Commande Bon Cadeau de Noël')" class="mt-6 w-full py-2.5 rounded-full bg-[#1E3A2F] hover:bg-[#2B5243] text-white font-medium text-xs transition-colors">
+                        Commander un Bon Cadeau
+                    </button>
+                </div>
+
+                <!-- Carte 3 : Duo Regard Parfait -->
+                <div class="rounded-3xl bg-white/10 backdrop-blur-md border border-[#D4AF37]/35 p-6 flex flex-col justify-between hover:border-[#D4AF37] transition-all">
+                    <div>
+                        <div class="flex items-center justify-between text-xs text-[#F3D9B1] uppercase tracking-wider mb-3">
+                            <span>❄️ Rituel Hiver</span>
+                            <span>Astuce entretien</span>
+                        </div>
+                        <h3 class="font-serif text-2xl font-semibold text-white mb-2">Protégez vos Cils en Hiver</h3>
+                        <p class="text-sm text-white/80 font-light leading-relaxed">
+                            Le froid et le chauffage assèchent les poils : brossez vos cils chaque matin à sec et nourrissez vos sourcils (Brow Lift) avec une goutte d'huile de ricin le soir.
+                        </p>
+                    </div>
+                    <a href="#conseils" class="mt-6 w-full py-2.5 rounded-full border border-white/40 hover:bg-white hover:text-charbon-profond text-white text-center font-medium text-xs transition-colors">
+                        Voir tous les conseils hiver
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    
     <!-- ==========================================
          3. PRESTATIONS & TARIFS (CILS, BROW LIFT & MAGNÉTISME)
          ========================================== -->
@@ -1857,6 +1977,24 @@
             if (formContainer) formContainer.classList.add('hidden');
             if (confirmationBox) confirmationBox.classList.remove('hidden');
         }
+    </script>
+    <script>
+        // Pluie de flocons de neige légers et discrets
+        (function () {
+            const symbols = ['❄', '✦', '•'];
+            const count = 22;
+
+            for (let i = 0; i < count; i++) {
+                const flake = document.createElement('span');
+                flake.className = 'snowflake';
+                flake.textContent = symbols[i % symbols.length];
+                flake.style.left = Math.random() * 100 + 'vw';
+                flake.style.fontSize = (Math.random() * 10 + 9) + 'px';
+                flake.style.animationDuration = (Math.random() * 10 + 10) + 's';
+                flake.style.animationDelay = (Math.random() * 10) + 's';
+                document.body.appendChild(flake);
+            }
+        })();
     </script>
 </body>
 </html>
