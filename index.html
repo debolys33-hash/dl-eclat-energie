@@ -249,63 +249,84 @@
     </section>
     
 <!-- ==========================================
-         SPÉCIAL NOËL : BONS CADEAUX
+         SPÉCIAL NOËL : BONS CADEAUX & CONSEILS FÊTES
          ========================================== -->
     <section id="noel-cadeaux" class="py-16 px-4 sm:px-6 lg:px-8">
         <div class="max-w-7xl mx-auto rounded-[2rem] bg-gradient-to-br from-[#1E3A2F] via-[#26473A] to-[#3A2328] text-blanc-creme p-8 sm:p-12 shadow-xl border border-[#D4AF37]/50 relative overflow-hidden">
             
-            <div class="text-center max-w-2xl mx-auto mb-10">
+            <!-- Halo doré décoratif -->
+            <div class="absolute -top-24 -right-24 w-80 h-80 rounded-full bg-[#D4AF37]/15 blur-3xl pointer-events-none"></div>
+            <div class="absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-[#8A2836]/25 blur-3xl pointer-events-none"></div>
+
+            <div class="relative z-10 text-center max-w-2xl mx-auto mb-10">
                 <span class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-white/10 border border-[#D4AF37]/50 text-[#F3D9B1] text-xs uppercase tracking-[0.2em] font-medium">
                     🎄 Magie des Fêtes • Idées Cadeaux
                 </span>
                 <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold mt-4 text-white">
-                    Offrez de l’Éclat pour Noël
+                    Sublimez vos Fêtes ou Offrez de l’Éclat
                 </h2>
                 <p class="text-sm sm:text-base text-white/80 mt-3 font-light">
-                    Glissez une parenthèse beauté sous le sapin avec nos bons cadeaux prêts à offrir.
+                    Préparez votre regard pour les réveillons ou glissez un bon cadeau sous le sapin.
                 </p>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+            <div class="relative z-10 grid grid-cols-1 md:grid-cols-3 gap-6">
                 
-                <!-- Carte Cadeau 1 : Extensions de Cils -->
-                <div class="rounded-3xl bg-blanc-creme text-charbon-profond border-2 border-[#D4AF37] p-6 sm:p-8 flex flex-col justify-between shadow-lg relative">
+                <!-- Carte 1 : Bon Cadeau Extensions de Cils -->
+                <div class="rounded-3xl bg-blanc-creme text-charbon-profond border-2 border-[#D4AF37] p-6 flex flex-col justify-between shadow-lg relative">
                     <span class="absolute -top-3 right-6 bg-[#8A2836] text-white text-[10px] uppercase tracking-widest font-semibold px-3 py-1 rounded-full">
                         Coup de cœur Noël
                     </span>
                     <div>
                         <div class="flex items-center justify-between text-xs text-[#8A2836] font-semibold uppercase tracking-wider mb-3">
-                            <span>🎁 Bon Cadeau Regard</span>
+                            <span>🎁 Bon Cadeau</span>
                             <span>Pose au choix</span>
                         </div>
-                        <h3 class="font-serif text-2xl font-semibold text-charbon-profond mb-2">Bon Cadeau Extensions de Cils</h3>
+                        <h3 class="font-serif text-2xl font-semibold text-charbon-profond mb-2">Extensions de Cils</h3>
                         <p class="text-sm text-taupe-doux font-light leading-relaxed">
-                            Offrez un regard intensifié pour les fêtes : <strong>Pose Cil à Cil</strong> (50 €), <strong>Mixte / Hybride</strong> (60 €) ou <strong>Volume Russe</strong> (65 €). Carte présentée avec soin, prête à glisser sous le sapin.
+                            Offrez un regard intensifié pour les fêtes : <strong>Cil à Cil</strong> (50 €), <strong>Mixte / Hybride</strong> (60 €) ou <strong>Volume Russe</strong> (65 €).
                         </p>
                     </div>
-                    <button type="button" onclick="openBookingModal('Bon Cadeau Extensions de Cils')" class="mt-6 w-full py-3 rounded-full bg-[#1E3A2F] hover:bg-[#2B5243] text-white font-medium text-xs transition-colors">
+                    <button type="button" onclick="openBookingModal('Bon Cadeau Extensions de Cils')" class="mt-6 w-full py-2.5 rounded-full bg-[#1E3A2F] hover:bg-[#2B5243] text-white font-medium text-xs transition-colors">
                         Offrir Extensions de Cils
                     </button>
                 </div>
 
-                <!-- Carte Cadeau 2 : Brow Lift -->
-                <div class="rounded-3xl bg-blanc-creme text-charbon-profond border-2 border-[#D4AF37] p-6 sm:p-8 flex flex-col justify-between shadow-lg relative">
+                <!-- Carte 2 : Bon Cadeau Brow Lift -->
+                <div class="rounded-3xl bg-blanc-creme text-charbon-profond border-2 border-[#D4AF37] p-6 flex flex-col justify-between shadow-lg relative">
                     <span class="absolute -top-3 right-6 bg-[#1E3A2F] text-white text-[10px] uppercase tracking-widest font-semibold px-3 py-1 rounded-full">
-                        Sourcils structurés
+                        Tenue 6 semaines
                     </span>
                     <div>
                         <div class="flex items-center justify-between text-xs text-[#1E3A2F] font-semibold uppercase tracking-wider mb-3">
-                            <span>🎁 Bon Cadeau Sourcils</span>
-                            <span>Tenue 6 semaines</span>
+                            <span>🎁 Bon Cadeau</span>
+                            <span>Sourcils structurés</span>
                         </div>
-                        <h3 class="font-serif text-2xl font-semibold text-charbon-profond mb-2">Bon Cadeau Brow Lift</h3>
+                        <h3 class="font-serif text-2xl font-semibold text-charbon-profond mb-2">Brow Lift</h3>
                         <p class="text-sm text-taupe-doux font-light leading-relaxed">
-                            Un cadeau tout en douceur pour discipliner et rehausser les sourcils : <strong>Brow Lift Naturel</strong> (40 €) ou <strong>Brow Lift &amp; Teinture</strong> (50 €), idéal pour un regard frais au quotidien.
+                            Rehaussez et disciplinez la ligne des sourcils en douceur : <strong>Brow Lift Naturel</strong> (40 €) ou <strong>Brow Lift &amp; Teinture</strong> (50 €).
                         </p>
                     </div>
-                    <button type="button" onclick="openBookingModal('Bon Cadeau Brow Lift')" class="mt-6 w-full py-3 rounded-full bg-[#8A2836] hover:bg-[#6E1E29] text-white font-medium text-xs transition-colors">
+                    <button type="button" onclick="openBookingModal('Bon Cadeau Brow Lift')" class="mt-6 w-full py-2.5 rounded-full bg-[#8A2836] hover:bg-[#6E1E29] text-white font-medium text-xs transition-colors">
                         Offrir un Brow Lift
                     </button>
+                </div>
+
+                <!-- Carte 3 : Conseil Réveillon & Hiver -->
+                <div class="rounded-3xl bg-white/10 backdrop-blur-md border border-[#D4AF37]/35 p-6 flex flex-col justify-between hover:border-[#D4AF37] transition-all">
+                    <div>
+                        <div class="flex items-center justify-between text-xs text-[#F3D9B1] uppercase tracking-wider mb-3">
+                            <span>❄️ Conseil Fêtes</span>
+                            <span>Anticiper</span>
+                        </div>
+                        <h3 class="font-serif text-2xl font-semibold text-white mb-2">Prête pour les Réveillons</h3>
+                        <p class="text-sm text-white/80 font-light leading-relaxed">
+                            Réservez votre pose ou votre remplissage <strong>3 à 5 jours avant les fêtes</strong>, et brossez vos cils chaque matin à sec malgré le froid et le chauffage.
+                        </p>
+                    </div>
+                    <a href="#conseils" class="mt-6 w-full py-2.5 rounded-full border border-white/40 hover:bg-white hover:text-charbon-profond text-white text-center font-medium text-xs transition-colors">
+                        Voir les conseils d'entretien
+                    </a>
                 </div>
 
             </div>
