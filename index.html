@@ -196,7 +196,98 @@
             </div>
         </div>
     </section>
+    
+<!-- ==========================================
+         SPÉCIAL NOËL : CILS PAILLETÉS & REGARD DE FÊTES
+         ========================================== -->
+    <section id="noel-fetes" class="py-16 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto rounded-[2rem] bg-gradient-to-br from-[#1E3A2F] via-[#26473A] to-[#3A2328] text-blanc-creme p-8 sm:p-12 shadow-xl border border-[#D4AF37]/50 relative overflow-hidden">
+            
+            <!-- Halo doré décoratif -->
+            <div class="absolute -top-24 -right-24 w-80 h-80 rounded-full bg-[#D4AF37]/15 blur-3xl pointer-events-none"></div>
+            <div class="absolute -bottom-24 -left-24 w-80 h-80 rounded-full bg-[#8A2836]/25 blur-3xl pointer-events-none"></div>
 
+            <div class="relative z-10 text-center max-w-2xl mx-auto mb-10">
+                <span class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-white/10 border border-[#D4AF37]/50 text-[#F3D9B1] text-xs uppercase tracking-[0.2em] font-medium">
+                    🎄 Magie des Fêtes • Édition Limitée
+                </span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold mt-4 text-white">
+                    Sublimez votre Regard pour les Fêtes
+                </h2>
+                <p class="text-sm sm:text-base text-white/80 mt-3 font-light">
+                    Préparez vos cils pour Noël et le Nouvel An avec une touche scintillante sur-mesure.
+                </p>
+            </div>
+
+            <div class="relative z-10 grid grid-cols-1 md:grid-cols-2 gap-8 items-stretch">
+                
+                <!-- Carte 1 : Prestation Cils Pailletés + Votre Photo -->
+                <div class="rounded-3xl bg-blanc-creme text-charbon-profond border-2 border-[#D4AF37] p-6 sm:p-8 flex flex-col justify-between shadow-lg relative">
+                    <span class="absolute -top-3 right-6 bg-[#8A2836] text-white text-[10px] uppercase tracking-widest font-semibold px-3 py-1 rounded-full">
+                        Nouveauté Fêtes
+                    </span>
+                    <div>
+                        <!-- Votre photo cils pailletés -->
+                        <div class="mb-5 rounded-2xl overflow-hidden border border-[#D4AF37]/50 aspect-square">
+                            <img src="cilsfetes.jpg" alt="Noël s'invite sur vos cils — Touches de cils pailletés" class="w-full h-full object-cover">
+                        </div>
+
+                        <div class="flex items-center justify-between text-xs text-[#8A2836] font-semibold uppercase tracking-wider mb-2">
+                            <span>✨ Option Fêtes</span>
+                            <span>À ajouter à votre pose</span>
+                        </div>
+                        <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-charbon-profond mb-2">
+                            Noël s’invite sur vos cils !
+                        </h3>
+                        <p class="text-sm text-taupe-doux font-light leading-relaxed">
+                            Craquez pour des <strong class="text-charbon-profond">petites touches de cils pailletés</strong> : une note délicate et lumineuse ajoutée à votre pose habituelle (Cil à Cil, Mixte ou Volume Russe) ou à votre remplissage.
+                        </p>
+                    </div>
+                    <button type="button" onclick="openBookingModal('Pose + Touche Cils Pailletés')" class="mt-6 w-full py-3 rounded-full bg-[#1E3A2F] hover:bg-[#2B5243] text-white font-semibold text-xs uppercase tracking-wider transition-colors">
+                        Réserver avec cils pailletés
+                    </button>
+                </div>
+
+                <!-- Carte 2 : Préparer son rendez-vous & Conseils Hiver -->
+                <div class="rounded-3xl bg-white/10 backdrop-blur-md border border-[#D4AF37]/40 p-6 sm:p-8 flex flex-col justify-between hover:border-[#D4AF37] transition-all">
+                    <div class="space-y-6">
+                        <div>
+                            <div class="flex items-center justify-between text-xs text-[#F3D9B1] uppercase tracking-wider mb-2">
+                                <span>📅 Créneaux Réveillons</span>
+                                <span>Conseil planning</span>
+                            </div>
+                            <h3 class="font-serif text-2xl sm:text-3xl font-semibold text-white mb-2">
+                                Anticipez votre Pose de Fêtes
+                            </h3>
+                            <p class="text-sm text-white/85 font-light leading-relaxed">
+                                Pensez à réserver votre <strong class="text-white font-medium">pose complète</strong>, votre <strong class="text-white font-medium">remplissage</strong> ou votre <strong class="text-white font-medium">Brow Lift</strong> 3 à 5 jours avant Noël ou le Nouvel An pour une tenue impeccable le jour J.
+                            </p>
+                        </div>
+
+                        <div class="border-t border-[#D4AF37]/30 pt-5">
+                            <div class="text-xs text-[#F3D9B1] uppercase tracking-wider mb-2">
+                                ❄️ Rituel Entretien Hiver
+                            </div>
+                            <p class="text-sm text-white/85 font-light leading-relaxed">
+                                Le froid et le chauffage assèchent les poils : brossez vos cils chaque matin à sec, nettoyez-les régulièrement avec un shampoing cils adapté et nourrissez vos sourcils (Brow Lift) le soir.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 flex flex-col sm:flex-row gap-3">
+                        <a href="#prestations" class="flex-1 py-3 rounded-full bg-[#D4AF37] hover:bg-[#C5A075] text-charbon-profond text-center font-semibold text-xs uppercase tracking-wider transition-colors">
+                            Voir les tarifs
+                        </a>
+                        <a href="#conseils" class="flex-1 py-3 rounded-full border border-white/40 hover:bg-white hover:text-charbon-profond text-white text-center font-medium text-xs transition-colors">
+                            Conseils entretien
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    
     <!-- ==========================================
          3. PRESTATIONS & TARIFS (CILS, BROW LIFT & MAGNÉTISME)
          ========================================== -->
@@ -1458,6 +1549,7 @@ Je recommande +++ »
                                 <option value="Pose Mixte (60€)" selected>Pose Mixte / Hybride (60 € • 2h15)</option>
                                 <option value="Volume Russe (65€)">Volume Russe (65 € • 2h30)</option>
                                 <option value="Dépose Délicate (20€)">Dépose Délicate (20 € • 30min)</option>
+                               <option value="Pose + Touche Cils Pailletés">Option Fêtes — Touche de Cils Pailletés</option>
                             </optgroup>
                             <optgroup label="Remplissage à 2 semaines">
                                 <option value="Remplissage — Cil à Cil (25 €)">2 sem. — Cil à Cil (25 €)</option>
