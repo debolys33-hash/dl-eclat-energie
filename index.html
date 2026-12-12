@@ -48,7 +48,15 @@
     </style>
 </head>
 <body class="bg-blanc-creme text-charbon-profond font-sans antialiased selection:bg-rose-poudre selection:text-charbon-profond">
-
+<!-- BANDEAU ANNONCE BON CADEAU NOËL -->
+    <div class="bg-[#1E3A2F] text-blanc-creme border-b border-[#D4AF37]/40 py-2.5 px-4 text-center text-xs sm:text-sm relative z-50">
+        <p class="inline-flex flex-wrap items-center justify-center gap-2">
+            <span>🎁 <strong class="text-[#F3D9B1] font-semibold">Idée Cadeau Noël :</strong> Offrez un Bon Cadeau Extensions de Cils (valable 3 mois)</span>
+            <a href="#bon-cadeau-noel" class="underline decoration-[#D4AF37] underline-offset-4 text-[#F3D9B1] hover:text-white font-semibold transition-colors">
+                Découvrir l'offre →
+            </a>
+        </p>
+    </div>
     <!-- ==========================================
          1. BARRE DE NAVIGATION & IDENTITÉ
          ========================================== -->
@@ -297,92 +305,6 @@
             </div>
         </div>
     </section>
-
-<!-- ==========================================
-         OFFRE SPÉCIALE NOËL : -5 € SUR LES POSES COMPLÈTES (14/12 AU 24/12)
-         ========================================== -->
-    <section id="offre-noel" class="py-12 px-4 sm:px-6 lg:px-8">
-        <div class="max-w-5xl mx-auto rounded-[2rem] bg-gradient-to-br from-[#1E3A2F] via-[#244337] to-[#2F2426] text-blanc-creme p-7 sm:p-10 shadow-xl border border-[#D4AF37]/50">
-            
-            <div class="text-center max-w-2xl mx-auto mb-8">
-                <span class="inline-flex items-center gap-2 px-4 py-1 rounded-full bg-white/10 border border-[#D4AF37]/50 text-[#F3D9B1] text-xs uppercase tracking-[0.18em] font-medium">
-                    🎄✨ Offre Spéciale Noël • Du 14/12 au 24/12
-                </span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-semibold mt-4 text-white">
-                    Sublimez votre regard pour les fêtes !
-                </h2>
-                <p class="text-sm sm:text-base text-white/85 mt-2 font-light">
-                    Du <strong class="text-white font-medium">14 au 24 décembre</strong>, faites-vous plaisir : bénéficiez de <strong class="text-[#F3D9B1] font-semibold">5 € de réduction</strong> sur toutes les poses complètes d'extensions de cils.
-                </p>
-            </div>
-
-            <!-- Les 3 poses complètes en promotion -->
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-                
-                <!-- Cil à cil -->
-                <div class="rounded-2xl bg-blanc-creme text-charbon-profond p-5 border border-[#D4AF37]/60 flex flex-col justify-between shadow-md">
-                    <div>
-                        <div class="flex items-center justify-between text-xs text-[#8A2836] font-semibold uppercase tracking-wider mb-2">
-                            <span>✨ Pose Complète</span>
-                            <span>-5 € Noël</span>
-                        </div>
-                        <h3 class="font-serif text-2xl font-semibold text-charbon-profond">Cil à cil</h3>
-                        <div class="mt-3 flex items-baseline gap-2.5">
-                            <span class="text-2xl font-bold text-[#1E3A2F]">45 €</span>
-                            <span class="text-sm text-taupe-doux line-through">50 €</span>
-                        </div>
-                    </div>
-                    <button type="button" onclick="openBookingModal('Offre Noël — Cil à cil (45€)')" class="mt-5 w-full py-2.5 rounded-full bg-[#1E3A2F] hover:bg-[#2B5243] text-white text-xs font-semibold uppercase tracking-wider transition-colors">
-                        Réserver cette pose
-                    </button>
-                </div>
-
-                <!-- Mixte -->
-                <div class="rounded-2xl bg-blanc-creme text-charbon-profond p-5 border-2 border-[#D4AF37] flex flex-col justify-between shadow-lg relative">
-                    <span class="absolute -top-3 right-4 bg-[#8A2836] text-white text-[10px] uppercase tracking-widest font-semibold px-3 py-0.5 rounded-full">
-                        Fêtes
-                    </span>
-                    <div>
-                        <div class="flex items-center justify-between text-xs text-[#8A2836] font-semibold uppercase tracking-wider mb-2">
-                            <span>✨ Pose Complète</span>
-                            <span>-5 € Noël</span>
-                        </div>
-                        <h3 class="font-serif text-2xl font-semibold text-charbon-profond">Mixte</h3>
-                        <div class="mt-3 flex items-baseline gap-2.5">
-                            <span class="text-2xl font-bold text-[#1E3A2F]">55 €</span>
-                            <span class="text-sm text-taupe-doux line-through">60 €</span>
-                        </div>
-                    </div>
-                    <button type="button" onclick="openBookingModal('Offre Noël — Mixte (55€)')" class="mt-5 w-full py-2.5 rounded-full bg-[#8A2836] hover:bg-[#6E1E29] text-white text-xs font-semibold uppercase tracking-wider transition-colors">
-                        Réserver cette pose
-                    </button>
-                </div>
-
-                <!-- Volume russe -->
-                <div class="rounded-2xl bg-blanc-creme text-charbon-profond p-5 border border-[#D4AF37]/60 flex flex-col justify-between shadow-md">
-                    <div>
-                        <div class="flex items-center justify-between text-xs text-[#8A2836] font-semibold uppercase tracking-wider mb-2">
-                            <span>✨ Pose Complète</span>
-                            <span>-5 € Noël</span>
-                        </div>
-                        <h3 class="font-serif text-2xl font-semibold text-charbon-profond">Volume russe</h3>
-                        <div class="mt-3 flex items-baseline gap-2.5">
-                            <span class="text-2xl font-bold text-[#1E3A2F]">60 €</span>
-                            <span class="text-sm text-taupe-doux line-through">65 €</span>
-                        </div>
-                    </div>
-                    <button type="button" onclick="openBookingModal('Offre Noël — Volume russe (60€)')" class="mt-5 w-full py-2.5 rounded-full bg-[#1E3A2F] hover:bg-[#2B5243] text-white text-xs font-semibold uppercase tracking-wider transition-colors">
-                        Réserver cette pose
-                    </button>
-                </div>
-
-            </div>
-
-            <p class="text-center text-xs sm:text-sm text-white/85 mt-6 font-light">
-                Offre valable du <strong class="text-[#F3D9B1] font-medium">14/12 au 24/12</strong> • Réservation en ligne directement sur le site ou par message privé.
-            </p>
-        </div>
-    </section>
     
     <!-- ==========================================
          3. PRESTATIONS & TARIFS (CILS, BROW LIFT & MAGNÉTISME)
@@ -419,87 +341,74 @@
 
             <!-- Grille des prestations -->
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" id="services-grid">
-                
-                <!-- CILS 1 : Pose Cil à Cil -->
-                <div class="service-card bg-blanc-creme rounded-3xl p-8 border border-rose-poudre/50 shadow-card hover:border-dore-champagne/70 transition-all duration-300 flex flex-col justify-between group" data-service-cat="cils">
-                    <div>
-                        <div class="flex justify-between items-start mb-4">
-                            <span class="px-3 py-1 rounded-full bg-beige-nude text-xs font-medium text-charbon-profond">Cils • Effet Naturel</span>
-                            <span class="font-serif text-2xl font-semibold text-dore-champagne">50 €</span>
+             <!-- 1. Cil à cil (Promo Noël intégrée) -->
+            <div class="rounded-3xl bg-gradient-to-b from-[#1E3A2F]/[0.06] to-blanc-creme border-2 border-[#D4AF37] p-6 sm:p-8 shadow-md relative flex flex-col justify-between">
+                <span class="absolute -top-3 right-6 bg-[#8A2836] text-white text-[10px] uppercase tracking-widest font-semibold px-3 py-1 rounded-full shadow-sm">
+                    🎄 Noël -5 € • 14 au 24/12
+                </span>
+                <div>
+                    <div class="flex items-baseline justify-between gap-4 mb-2">
+                        <h3 class="font-serif text-2xl font-semibold text-charbon-profond">Cil à cil</h3>
+                        <div class="text-right">
+                            <span class="text-sm text-taupe-doux line-through mr-1.5">50 €</span>
+                            <span class="font-serif text-2xl font-bold text-[#1E3A2F]">45 €</span>
                         </div>
-                        <h3 class="font-serif text-2xl font-semibold text-charbon-profond group-hover:text-dore-champagne transition-colors">
-                            Pose Cil à Cil
-                        </h3>
-                        <div class="flex items-center gap-2 text-xs text-taupe-doux mt-2 mb-4">
-                            <i class="ph ph-clock text-dore-champagne text-sm"></i>
-                            <span>Durée : 2h00 à 2h30</span>
-                        </div>
-                        <p class="text-sm text-taupe-doux leading-relaxed font-light">
-                            Application délicate d'une extension en soie sur chaque cil naturel isolé. Idéal pour allonger et courber le regard avec un effet mascara subtil au quotidien.
-                        </p>
                     </div>
-                    <div class="mt-8 pt-4 border-t border-beige-nude">
-                        <button type="button" onclick="openBookingModal('Pose Cil à Cil (50€)')" class="w-full py-2.5 rounded-full border border-charbon-profond/20 hover:bg-charbon-profond hover:text-white text-charbon-profond text-xs font-medium transition-colors flex items-center justify-center gap-1.5">
-                            <span>Réserver</span>
-                            <i class="ph ph-arrow-right"></i>
-                        </button>
-                    </div>
+                    <p class="text-xs text-[#8A2836] font-medium mb-3">Pose complète • Effet naturel &amp; élégant</p>
+                    <p class="text-sm text-taupe-doux font-light leading-relaxed">
+                        Une extension posée sur chaque cil naturel pour allonger et intensifier votre regard tout en douceur.
+                    </p>
                 </div>
+                <button type="button" onclick="openBookingModal('Offre Noël — Cil à cil (45€)')" class="mt-6 w-full py-3 rounded-full bg-[#1E3A2F] hover:bg-[#2B5243] text-white text-xs font-semibold uppercase tracking-wider transition-colors">
+                    Réserver l'offre Noël (45 €)
+                </button>
+            </div>
 
-                <!-- CILS 2 : Pose Mixte -->
-                <div class="service-card bg-blanc-creme rounded-3xl p-8 border-2 border-dore-champagne/60 shadow-soft relative flex flex-col justify-between group" data-service-cat="cils">
-                    <div class="absolute -top-3.5 right-8 bg-dore-champagne text-white text-[10px] uppercase tracking-widest font-semibold px-3.5 py-1 rounded-full shadow-sm">
-                        Best-seller Cils
-                    </div>
-                    <div>
-                        <div class="flex justify-between items-start mb-4">
-                            <span class="px-3 py-1 rounded-full bg-rose-poudre/60 text-xs font-medium text-charbon-profond">Cils • Équilibre</span>
-                            <span class="font-serif text-2xl font-semibold text-dore-champagne">60 €</span>
+            <!-- 2. Pose Mixte / Hybride (Promo Noël intégrée) -->
+            <div class="rounded-3xl bg-gradient-to-b from-[#1E3A2F]/[0.06] to-blanc-creme border-2 border-[#D4AF37] p-6 sm:p-8 shadow-md relative flex flex-col justify-between">
+                <span class="absolute -top-3 right-6 bg-[#8A2836] text-white text-[10px] uppercase tracking-widest font-semibold px-3 py-1 rounded-full shadow-sm">
+                    🎄 Noël -5 € • 14 au 24/12
+                </span>
+                <div>
+                    <div class="flex items-baseline justify-between gap-4 mb-2">
+                        <h3 class="font-serif text-2xl font-semibold text-charbon-profond">Pose Mixte</h3>
+                        <div class="text-right">
+                            <span class="text-sm text-taupe-doux line-through mr-1.5">60 €</span>
+                            <span class="font-serif text-2xl font-bold text-[#1E3A2F]">55 €</span>
                         </div>
-                        <h3 class="font-serif text-2xl font-semibold text-charbon-profond group-hover:text-dore-champagne transition-colors">
-                            Pose Mixte (Hybride)
-                        </h3>
-                        <div class="flex items-center gap-2 text-xs text-taupe-doux mt-2 mb-4">
-                            <i class="ph ph-clock text-dore-champagne text-sm"></i>
-                            <span>Durée : 2h00 à 2h15</span>
-                        </div>
-                        <p class="text-sm text-taupe-doux leading-relaxed font-light">
-                            Alliance harmonieuse du Cil à Cil et de bouquets légers faits main. Apporte volume vaporeux, texture et profondeur tout en conservant une grande douceur.
-                        </p>
                     </div>
-                    <div class="mt-8 pt-4 border-t border-beige-nude">
-                        <button type="button" onclick="openBookingModal('Pose Mixte (60€)')" class="w-full py-2.5 rounded-full bg-dore-champagne hover:bg-dore-hover text-white text-xs font-medium transition-colors shadow-sm flex items-center justify-center gap-1.5">
-                            <span>Réserver</span>
-                            <i class="ph ph-arrow-right"></i>
-                        </button>
-                    </div>
+                    <p class="text-xs text-[#8A2836] font-medium mb-3">Pose complète • Équilibre longueur &amp; densité</p>
+                    <p class="text-sm text-taupe-doux font-light leading-relaxed">
+                        L'alliance parfaite entre le cil à cil et les bouquets légers pour un regard étoffé, souple et lumineux.
+                    </p>
                 </div>
+                <button type="button" onclick="openBookingModal('Offre Noël — Mixte (55€)')" class="mt-6 w-full py-3 rounded-full bg-[#1E3A2F] hover:bg-[#2B5243] text-white text-xs font-semibold uppercase tracking-wider transition-colors">
+                    Réserver l'offre Noël (55 €)
+                </button>
+            </div>
 
-                <!-- CILS 3 : Volume Russe -->
-                <div class="service-card bg-blanc-creme rounded-3xl p-8 border border-rose-poudre/50 shadow-card hover:border-dore-champagne/70 transition-all duration-300 flex flex-col justify-between group" data-service-cat="cils">
-                    <div>
-                        <div class="flex justify-between items-start mb-4">
-                            <span class="px-3 py-1 rounded-full bg-beige-nude text-xs font-medium text-charbon-profond">Cils • Regard Velours</span>
-                            <span class="font-serif text-2xl font-semibold text-dore-champagne">65 €</span>
+            <!-- 3. Volume Russe (Promo Noël intégrée) -->
+            <div class="rounded-3xl bg-gradient-to-b from-[#1E3A2F]/[0.06] to-blanc-creme border-2 border-[#D4AF37] p-6 sm:p-8 shadow-md relative flex flex-col justify-between">
+                <span class="absolute -top-3 right-6 bg-[#8A2836] text-white text-[10px] uppercase tracking-widest font-semibold px-3 py-1 rounded-full shadow-sm">
+                    🎄 Noël -5 € • 14 au 24/12
+                </span>
+                <div>
+                    <div class="flex items-baseline justify-between gap-4 mb-2">
+                        <h3 class="font-serif text-2xl font-semibold text-charbon-profond">Volume Russe</h3>
+                        <div class="text-right">
+                            <span class="text-sm text-taupe-doux line-through mr-1.5">65 €</span>
+                            <span class="font-serif text-2xl font-bold text-[#1E3A2F]">60 €</span>
                         </div>
-                        <h3 class="font-serif text-2xl font-semibold text-charbon-profond group-hover:text-dore-champagne transition-colors">
-                            Volume Russe
-                        </h3>
-                        <div class="flex items-center gap-2 text-xs text-taupe-doux mt-2 mb-4">
-                            <i class="ph ph-clock text-dore-champagne text-sm"></i>
-                            <span>Durée : 2h15 à 2h30</span>
-                        </div>
-                        <p class="text-sm text-taupe-doux leading-relaxed font-light">
-                            Façonnage d'éventails ultra-fins (3D à 6D) posés sur chaque cil naturel. Offre une frange de cils dense, glamour et soyeuse sans alourdir la paupière.
-                        </p>
                     </div>
-                    <div class="mt-8 pt-4 border-t border-beige-nude">
-                        <button type="button" onclick="openBookingModal('Volume Russe (65€)')" class="w-full py-2.5 rounded-full border border-charbon-profond/20 hover:bg-charbon-profond hover:text-white text-charbon-profond text-xs font-medium transition-colors flex items-center justify-center gap-1.5">
-                            <span>Réserver</span>
-                            <i class="ph ph-arrow-right"></i>
-                        </button>
-                    </div>
+                    <p class="text-xs text-[#8A2836] font-medium mb-3">Pose complète • Regard intense &amp; glamour</p>
+                    <p class="text-sm text-taupe-doux font-light leading-relaxed">
+                        Des bouquets aériens faits main pour une ligne de cils dense, veloutée et sophistiquée pour les fêtes.
+                    </p>
                 </div>
+                <button type="button" onclick="openBookingModal('Offre Noël — Volume russe (60€)')" class="mt-6 w-full py-3 rounded-full bg-[#1E3A2F] hover:bg-[#2B5243] text-white text-xs font-semibold uppercase tracking-wider transition-colors">
+                    Réserver l'offre Noël (60 €)
+                </button>
+            </div>
 
                 <!-- CILS 4 : Remplissage -->
                 <div class="service-card bg-blanc-creme border border-rose-poudre/70 rounded-3xl p-6 sm:p-7 shadow-card flex flex-col justify-between" data-service-cat="cils">
@@ -1637,19 +1546,22 @@ Je recommande +++ »
 
                     <div>
                         <label for="service-select" class="block text-xs font-semibold uppercase tracking-wider text-charbon-profond mb-1.5">
-1. Prestation souhaitée *
+<label for="service-select" class="block text-xs font-semibold uppercase tracking-wider text-charbon-profond mb-2">
+                            Prestation souhaitée *
                         </label>
                         <select id="service-select" name="Prestation" required class="w-full px-4 py-3 rounded-2xl bg-white border border-rose-poudre/80 text-sm text-charbon-profond focus:outline-none focus:border-dore-champagne">
+                            <optgroup label="🎄 Offre Spéciale Noël (du 14/12 au 24/12)">
+                                <option value="Offre Noël — Cil à cil (45€)">Noël (14-24/12) — Cil à cil : 45 € (au lieu de 50 €)</option>
+                                <option value="Offre Noël — Mixte (55€)">Noël (14-24/12) — Mixte : 55 € (au lieu de 60 €)</option>
+                                <option value="Offre Noël — Volume russe (60€)">Noël (14-24/12) — Volume russe : 60 € (au lieu de 65 €)</option>
+                                <option value="Pose + Touche Cils Pailletés">Option Fêtes — Touche de Cils Pailletés</option>
+                                <option value="Bon Cadeau Noël — Extensions de Cils">🎁 Bon Cadeau Noël — Extensions de Cils (valable 3 mois)</option>
+                            </optgroup>
                             <optgroup label="Beauté des Cils">
                                 <option value="Pose Cil à Cil (50€)">Pose Cil à Cil — Naturel (50 € • 2h)</option>
                                 <option value="Pose Mixte (60€)" selected>Pose Mixte / Hybride (60 € • 2h15)</option>
                                 <option value="Volume Russe (65€)">Volume Russe (65 € • 2h30)</option>
                                 <option value="Dépose Délicate (20€)">Dépose Délicate (20 € • 30min)</option>
-                                <option value="Pose + Touche Cils Pailletés">Option Fêtes — Touche de Cils Pailletés</option>
-                                <option value="Offre Noël — Cil à cil (45€)">Noël — Cil à cil (45 € au lieu de 50 €)</option>
-                                <option value="Offre Noël — Mixte (55€)">Noël — Mixte (55 € au lieu de 60 €)</option>
-                                <option value="Offre Noël — Volume russe (60€)">Noël — Volume russe (60 € au lieu de 65 €)</option>
-                                <option value="Bon Cadeau Noël — Extensions de Cils">Bon Cadeau Noël — Extensions de Cils</option>
                             </optgroup>
                             <optgroup label="Remplissage à 2 semaines">
                                 <option value="Remplissage — Cil à Cil (25 €)">2 sem. — Cil à Cil (25 €)</option>
@@ -1666,13 +1578,14 @@ Je recommande +++ »
                                 <option value="Remplissage 4 semaines — Hybride (45 €)">4 sem. — Hybride (45 €)</option>
                                 <option value="Remplissage 4 semaines — Volume Russe (55 €)">4 sem. — Volume Russe (55 €)</option>
                             </optgroup>
-                         <optgroup label="Sourcils & Brow Lift">
+                            <optgroup label="Sourcils & Brow Lift">
                                 <option value="Brow Lift Naturel (40€)">Brow Lift Naturel (40 € • 45min)</option>
                                 <option value="Brow Lift avec Teinture (50€)">Brow Lift avec Teinture (50 € • 45min)</option>
                                 <option value="Épilation au Fil — Sourcils (10 €)">Épilation au Fil — Sourcils (10 €)</option>
                                 <option value="Épilation au Fil — Lèvres (8 €)">Épilation au Fil — Lèvres (8 €)</option>
                                 <option value="Épilation au Fil — Bas du visage (8 €)">Épilation au Fil — Bas du visage (8 €)</option>
                             </optgroup>
+                        </select>
                         </select>
                     </div>
 
@@ -2073,6 +1986,41 @@ Je recommande +++ »
                 flake.style.fontSize = (Math.random() * 10 + 9) + 'px';
                 flake.style.animationDuration = (Math.random() * 10 + 10) + 's';
                 flake.style.animationDelay = (Math.random() * 10) + 's';
+                document.body.appendChild(flake);
+            }
+        })();
+    </script>
+    <!-- ==========================================
+         EFFET NEIGE LÉGÈRE POUR LES FÊTES
+         ========================================== -->
+    <style>
+        .snowflake {
+            position: fixed;
+            top: -10px;
+            color: #D4AF37;
+            user-select: none;
+            pointer-events: none;
+            z-index: 9999;
+            animation: fall linear infinite;
+            opacity: 0.7;
+        }
+        @keyframes fall {
+            0% { transform: translateY(-10vh) translateX(0); }
+            100% { transform: translateY(105vh) translateX(25px); }
+        }
+    </style>
+    <script>
+        (function() {
+            const count = 28;
+            const symbols = ['❄', '•', '✦'];
+            for (let i = 0; i < count; i++) {
+                const flake = document.createElement('div');
+                flake.className = 'snowflake';
+                flake.textContent = symbols[i % symbols.length];
+                flake.style.left = Math.random() * 100 + 'vw';
+                flake.style.fontSize = (Math.random() * 10 + 8) + 'px';
+                flake.style.animationDuration = (Math.random() * 8 + 7) + 's';
+                flake.style.animationDelay = (Math.random() * 8) + 's';
                 document.body.appendChild(flake);
             }
         })();
