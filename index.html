@@ -1703,7 +1703,8 @@ Créneau souhaité *
          ========================================== -->
     <script>
         const esc = s => s.replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-window.addEventListener('hashchange', () => { if (location.hash === '#mentions') document.getElementById('mentions').open = true; });
+function openMentions(){ if (location.hash === '#mentions') document.getElementById('mentions').open = true; }
+window.addEventListener('hashchange', openMentions); openMentions();
         // 1. Gestion du Menu Mobile
         const mobileMenuBtn = document.getElementById('mobile-menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
