@@ -1562,12 +1562,15 @@ Je recommande +++ »
                         <label for="service-select" class="block text-xs font-semibold uppercase tracking-wider text-charbon-profond mb-1.5">
                             Prestation souhaitée *
                         </label>
+                        <label class="mt-3 flex items-center gap-2.5 text-sm text-charbon-profond cursor-pointer select-none">
+                        <input type="checkbox" id="option-paillettes" name="option_paillettes" value="Oui (à préciser sur place : +5 € ou +10 €)" class="h-4 w-4 rounded border-[#1E3A2F] text-[#1E3A2F] focus:ring-[#1E3A2F]">
+                        <span>✨ Ajouter l'option cils pailletés <span class="text-xs text-taupe-doux">(+5 € ou +10 €, à choisir sur place)</span></span>
+                        </label>
                         <select id="service-select" name="Prestation" required class="w-full px-4 py-3 rounded-2xl bg-white border border-rose-poudre/80 text-sm text-charbon-profond focus:outline-none focus:border-dore-champagne">
                             <optgroup label="🎄 Offre Spéciale Noël (du 14/12 au 24/12)">
                                 <option value="Offre Noël — Cil à cil (45€)">Noël (14-24/12) — Cil à cil : 45 € (au lieu de 50 €)</option>
                                 <option value="Offre Noël — Hybride (55€)">Noël (14-24/12) — Hybride : 55 € (au lieu de 60 €)</option>
                                 <option value="Offre Noël — Volume russe (60€)">Noël (14-24/12) — Volume russe : 60 € (au lieu de 65 €)</option>
-                                <option value="Pose + Touche Cils Pailletés">Option Fêtes — Touche de Cils Pailletés</option>
                                 <option value="Bon Cadeau Noël — Extensions de Cils">🎁 Bon Cadeau Noël — Extensions de Cils (valable 3 mois)</option>
                             </optgroup>
                             <optgroup label="Beauté des Cils">
@@ -1867,17 +1870,21 @@ window.addEventListener('hashchange', openMentions); openMentions();
             });
         }
 
-        function buildEmailMessage(payload) {
-            const subject = `Demande de rendez-vous — ${payload.service} (${payload.name})`;
-            const body =
-                `Bonjour DL Éclat et Énergie,\n\n` +
-                `Nouvelle demande de rendez-vous :\n` +
-                `- Prestation : ${payload.service}\n` +
-                `- Date souhaitée : ${payload.formattedDate}\n` +
-                `- Créneau souhaité : ${payload.time}\n` +
-                `- Nom : ${payload.name}\n` +
-                `- Téléphone : ${payload.phone}\n` +
-                `- Email : ${payload.email}\n` +
+    function buildEmailMessage(payload) {
+        const paillettesCochée = document.getElementById('option-paillettes')?.checked;
+        const textePaillettes = paillettesCochée ? ' + Option cils pailletés (à préciser sur place)' : '';
+        const serviceComplet = `${payload.service}${textePaillettes}`;
+
+        const subject = `Demande de rendez-vous — ${serviceComplet} (${payload.name})`;
+        const body =
+            `Bonjour DL Éclat et Énergie,\n\n` +
+            `Nouvelle demande de rendez-vous :\n` +
+            `- Prestation : ${serviceComplet}\n` +
+            `- Date souhaitée : ${payload.formattedDate}\n` +
+            `- Créneau souhaité : ${payload.time}\n` +
+            `- Nom : ${payload.name}\n` +
+            `- Téléphone : ${payload.phone}\n` +
+            `- Email : ${payload.email}\n` +
                 `- Précisions : ${payload.notes || 'Aucune'}`;
 
             return {
